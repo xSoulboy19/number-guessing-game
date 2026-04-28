@@ -10,7 +10,7 @@ This project is a terminal-based Number Guessing Game in Python. The program gen
 
 
 
-1. Make sure Python is installed 
+1\. Make sure Python is installed 
 
 2\. Download the project file number\_guessing\_game.py
 
